@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>成为虎王鼠宝蛛皇追随者的每一天</title>
+<meta name="claude:search" content="一个米色纸张风格的中文私人档案网站。可以写日记、分类收藏照片，并在权顺荣（HOSHI）专属页记录喜欢的瞬间。内容保存在浏览器里。">
+<style>
+:root{--band:#e9dfcf;--btn:#fffaf2;--field:#fffefa;--ink:#302c29;--muted:#81786f;--paper:#f6f0e6;--card:#fffdf8;--line:#e7ddce;--rust:#a65d43;--sage:#78816b;--shadow:0 12px 35px #49351b12}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Noto Serif SC","Songti SC",serif}
+header{padding:28px max(22px,calc((100% - 1080px)/2));background:var(--band);border-bottom:1px solid var(--line)}
+.kicker{font:11px Arial,sans-serif;letter-spacing:3px;color:var(--rust)}h1{font-size:clamp(25px,4vw,42px);font-weight:500;line-height:1.25;margin:12px 0 8px}.sub{color:var(--muted);font-size:13px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}nav button,.btn{border:1px solid var(--line);background:var(--btn);color:var(--ink);padding:10px 15px;border-radius:999px;cursor:pointer;font:13px Arial,sans-serif}nav button.active,.btn.primary{background:var(--ink);color:var(--btn);border-color:var(--ink)}
+main{max-width:1080px;margin:30px auto;padding:0 20px 60px}.hero{display:grid;grid-template-columns:1.3fr .7fr;gap:18px;margin-bottom:24px}.panel,.tile{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}.hero h2{font-size:25px;font-weight:500;margin:8px 0}.hero p{color:var(--muted);line-height:1.8;font-size:14px}.stamp{font:11px Arial,sans-serif;letter-spacing:2px;color:var(--rust)}.quote{font-size:17px;line-height:1.8}.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:28px 0 14px}.sectionhead h2{font-size:21px;font-weight:500;margin:0}.muted{color:var(--muted);font-size:12px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tile h3{font-size:16px;font-weight:500;margin:0 0 7px}.tile p{font-size:13px;color:var(--muted);line-height:1.7;margin:0}.formrow{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.input,textarea,select{border:1px solid var(--line);background:var(--field);border-radius:10px;padding:11px 12px;color:var(--ink);font:14px/1.5 inherit;font-family:inherit;min-width:0}.input{flex:1}textarea{width:100%;min-height:100px;resize:vertical}.entry{padding:16px 0;border-bottom:1px solid var(--line)}.entry:last-child{border:0}.entrytop{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font:11px Arial,sans-serif}.entry h3{font-weight:500;margin:9px 0}.entry p{white-space:pre-wrap;line-height:1.75;font-size:14px}.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.photo{border:1px solid var(--line);border-radius:13px;overflow:hidden;background:var(--card)}.photo img{width:100%;height:190px;object-fit:cover;display:block}.photo div{padding:10px}.photo strong{font-size:13px;font-weight:500}.photo small{display:block;color:var(--muted);font:10px Arial,sans-serif;margin-top:5px}.hoshihead{background:var(--band);border-radius:16px;padding:22px;margin-bottom:16px}.hoshihead h2{font-size:28px;font-weight:500;margin:5px 0}.hidden{display:none}.empty{padding:25px;text-align:center;color:var(--muted);font-size:13px;border:1px dashed var(--line);border-radius:12px}.note{font-size:11px;color:var(--muted);line-height:1.7;margin-top:12px}.footer{text-align:center;color:var(--muted);font-size:11px;margin-top:35px;letter-spacing:1px}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.photos{grid-template-columns:repeat(2,1fr)}.photo img{height:145px}main{margin-top:18px}}
+
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--band:#2b2621;--btn:#2f2a25;--field:#1d1a17;--ink:#eee6da;--muted:#aca296;--paper:#181512;--card:#24201c;--line:#3d362e;--rust:#d68b6e;--shadow:0 12px 35px #0006;color-scheme:dark}}
+:root[data-theme="dark"]{--band:#2b2621;--btn:#2f2a25;--field:#1d1a17;--ink:#eee6da;--muted:#aca296;--paper:#181512;--card:#24201c;--line:#3d362e;--rust:#d68b6e;--shadow:0 12px 35px #0006;color-scheme:dark}
+#toast{position:fixed;left:16px;right:16px;bottom:0;margin:0 auto 16px;max-width:420px;padding:12px 16px;padding-bottom:calc(12px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--paper);border-radius:12px;text-align:center;font-size:13px}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(color-mix(in srgb,var(--paper) var(--veil,60%),transparent),color-mix(in srgb,var(--paper) var(--veil,60%),transparent)),var(--bg,none) center/cover}
+body.hasbg header{background:color-mix(in srgb,var(--band) 70%,transparent)}
+#bgbtn{margin-top:12px}#bgpanel{margin-top:12px;max-width:460px}#bgpanel.hidden{display:none}#bgpanel input{max-width:100%}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:5;margin:0;justify-content:space-evenly;flex-wrap:nowrap;padding:10px 8px calc(10px + env(safe-area-inset-bottom,0px));background:var(--band);border-top:1px solid var(--line)}
+nav button{width:52px;height:52px;padding:0;border-radius:50%;display:grid;place-items:center;flex:none}
+nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+main{padding-bottom:130px}
+#toast{bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+body.hasbg .panel,body.hasbg .tile,body.hasbg .hoshihead,body.hasbg .photo{background:color-mix(in srgb,var(--card) 58%,transparent);border-color:color-mix(in srgb,var(--ink) 14%,transparent);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4)}
+body.hasbg nav{background:color-mix(in srgb,var(--band) 60%,transparent);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+body.hasbg .input,body.hasbg textarea,body.hasbg select{background:color-mix(in srgb,var(--field) 70%,transparent)}
+body.hasbg main{--muted:color-mix(in srgb,var(--ink) 82%,transparent);--rust:color-mix(in srgb,#c0714f 55%,var(--ink))}
+body.hasbg main .panel p,body.hasbg main .tile p{color:var(--muted)!important}
+</style>
+</head>
+<body>
+<header>
+ <div class="kicker">A LITTLE WORLD OF MY OWN · PERSONAL ARCHIVE</div>
+ <h1>成为虎王鼠宝蛛皇追随者的每一天</h1>
+ <div class="sub">把日子收进抽屉，把喜欢的人认真珍藏。</div>
+ <nav>
+  <button class="active" data-tab="home" title="档案首页" aria-label="档案首页"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></svg></button>
+  <button data-tab="diary" title="日常日记" aria-label="日常日记"><svg viewBox="0 0 24 24"><path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"/></svg></button>
+  <button data-tab="gallery" title="照片收藏馆" aria-label="照片收藏馆"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 17l5-5 4 4 3-3 6 6M15 9h.01"/></svg></button>
+  <button data-tab="hoshi" title="权顺荣专属页" aria-label="权顺荣专属页"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.8 6.3.7-4.7 4.3 1.3 6.2L12 16.8 6.4 20l1.3-6.2L3 9.5l6.3-.7z"/></svg></button>
+  <button data-tab="about" title="关于这个角落" aria-label="关于这个角落"><svg viewBox="0 0 24 24"><path d="M12 21a9 9 0 100-18 9 9 0 000 18zM12 11v6M12 7.5h.01"/></svg></button>
+ </nav>
+ <button class="btn" id="bgbtn">换背景</button>
+ <div class="panel hidden" id="bgpanel">
+  <div class="formrow"><button class="btn" data-bg="">默认</button><button class="btn" data-bg="linear-gradient(135deg,#f4b6c2,#b8c6f0)">樱花蓝</button><button class="btn" data-bg="linear-gradient(135deg,#a8c9a0,#f3e5ab)">青草</button><button class="btn" data-bg="linear-gradient(160deg,#f6a94c,#d9603b)">暖橙</button></div>
+  <label class="muted">用自己的图片<br><input type="file" id="bgfile" accept="image/*"></label>
+  <div class="formrow"><label class="muted">背景淡化程度 <input type="range" id="bgveil" min="0" max="90" value="60"></label></div>
+ </div>
+</header>
+<main>
+<section id="home">
+ <div class="hero">
+  <div class="panel"><div class="stamp">WELCOME TO MY ARCHIVE</div><h2>今天也有值得收藏的事。</h2><p>这里不需要完美的表达，也不必追赶谁的时间。开心的、平凡的、突然想记住的，都可以在这里拥有自己的位置。</p><button class="btn primary" onclick="showTab('diary')">写下今天</button></div>
+  <div class="panel"><div class="stamp">TODAY'S LITTLE REMINDER</div><p class="quote">“生活不是等待特别的时刻，而是把普通的时刻认真保存。”</p><div class="muted" id="today"></div></div>
+ </div>
+ <div class="sectionhead"><h2>档案目录</h2><span class="muted">YOUR PRIVATE INDEX</span></div>
+ <div class="grid">
+  <div class="tile" onclick="showTab('diary')" style="cursor:pointer"><h3>01 / 日常日记</h3><p>写下心情、碎碎念和生活片段。</p></div>
+  <div class="tile" onclick="showTab('gallery')" style="cursor:pointer"><h3>02 / 照片收藏馆</h3><p>按分类整理照片，留下上传时间。</p></div>
+  <div class="tile" onclick="showTab('hoshi')" style="cursor:pointer"><h3>03 / 权顺荣档案</h3><p>关于舞台、作品和喜欢的瞬间。</p></div>
+ </div>
+</section>
+<section id="diary" class="hidden">
+ <div class="sectionhead"><h2>日常日记</h2><span class="muted">SMALL NOTES, BIG DAYS</span></div>
+ <div class="panel">
+  <input class="input" id="diaryTitle" placeholder="给今天起个标题（可选）">
+  <div style="height:10px"></div><textarea id="diaryText" placeholder="今天发生了什么？有什么想留下来？"></textarea>
+  <div class="formrow"><button class="btn primary" onclick="addDiary()">保存这篇日记</button></div>
+  <div class="note">保存时间会自动记录到分钟。内容保存在当前浏览器中。</div>
+ </div>
+ <div id="diaryList" class="panel" style="margin-top:15px"></div>
+</section>
+<section id="gallery" class="hidden">
+ <div class="sectionhead"><h2>照片收藏馆</h2><span class="muted">PHOTO CABINET</span></div>
+ <div class="panel">
+  <div class="formrow"><input class="input" id="photoTitle" placeholder="照片标题 / 简短备注"><select id="photoCategory"><option>日常生活</option><option>旅行风景</option><option>美食记录</option><option>朋友与回忆</option><option>演出与追星</option><option>绘画与创作</option><option>其他</option></select></div>
+  <div class="formrow"><input type="file" id="photoFiles" accept="image/*" multiple class="input"><button class="btn primary" onclick="addPhotos()">收进收藏馆</button></div>
+  <div class="note">支持一次选择多张图片。上传时间按本机时间记录，精确到分钟；照片和记录保存在当前浏览器，清除浏览器数据可能导致内容丢失。</div>
+ </div>
+ <div class="sectionhead"><h2>我的照片</h2><select id="filter" onchange="renderPhotos()"><option>全部分类</option><option>日常生活</option><option>旅行风景</option><option>美食记录</option><option>朋友与回忆</option><option>演出与追星</option><option>绘画与创作</option><option>其他</option></select></div>
+ <div id="photoList" class="photos"></div>
+</section>
+<section id="hoshi" class="hidden">
+ <div class="hoshihead"><div class="stamp">SPECIAL COLLECTION · 01</div><h2>权顺荣 HOSHI</h2><div class="muted">关于舞台、热爱，以及那些想反复珍藏的瞬间。</div></div>
+ <div class="panel">
+  <h3 style="font-weight:500">添加一条收藏</h3>
+  <input class="input" id="hoshiTitle" placeholder="标题，例如：今天又看了那段舞台">
+  <div style="height:10px"></div><select id="hoshiType"><option>舞台与表演</option><option>公开活动</option><option>作品与音乐</option><option>可爱瞬间</option><option>我的观后感</option><option>其他</option></select>
+  <div style="height:10px"></div><textarea id="hoshiText" placeholder="记下这次想收藏的内容……"></textarea>
+  <div class="formrow"><button class="btn primary" onclick="addHoshi()">保存到权顺荣档案</button></div>
+ </div>
+ <div id="hoshiList" class="panel" style="margin-top:15px"></div>
+</section>
+<section id="about" class="hidden">
+ <div class="panel"><div class="stamp">ABOUT THIS LITTLE CORNER</div><h2 style="font-weight:500">这是一个慢慢长大的私人空间。</h2><p style="line-height:1.9;color:var(--muted);font-size:14px">可以在这里记录生活，也可以把喜欢的事物分门别类地珍藏。它不需要一开始就完整，新的栏目、新的分类和新的故事，都可以以后再添加。</p><p class="note">隐私提示：当前版本是本地浏览器原型，内容只保存在你当前的浏览器里，不会自动同步到其他设备。请不要在里面保存密码、证件号码等敏感信息。</p></div>
+</section>
+<div class="footer">MADE OF LITTLE MOMENTS · KEEP WHAT MATTERS</div>
+</main>
+<div id="toast" class="hidden" role="status"></div>
+<script>
+const KEY='little_archive_v1';
+let data={diary:[],photos:[],hoshi:[]};
+try{data=Object.assign(data,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+let tt;function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.remove('hidden');clearTimeout(tt);tt=setTimeout(()=>t.classList.add('hidden'),3500)}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(data));return true}catch(e){toast('没有保存成功：浏览器空间可能已满。');return false}}
+function stamp(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')+' '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function showTab(t){document.querySelectorAll('main>section').forEach(x=>x.classList.add('hidden'));document.getElementById(t).classList.remove('hidden');document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===t));if(t==='diary')renderDiary();if(t==='gallery')renderPhotos();if(t==='hoshi')renderHoshi();window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
+document.getElementById('today').textContent=new Date().toLocaleDateString('zh-CN',{year:'numeric',month:'long',day:'numeric',weekday:'long'});
+function addDiary(){let title=document.getElementById('diaryTitle').value.trim(),body=document.getElementById('diaryText').value.trim();if(!body){toast('先写一点内容再保存吧。');return}data.diary.unshift({title:title||'未命名日记',body,time:stamp()});if(!save()){data.diary.shift();return}document.getElementById('diaryTitle').value='';document.getElementById('diaryText').value='';renderDiary()}
+function renderDiary(){let el=document.getElementById('diaryList');el.innerHTML=data.diary.length?data.diary.map((x,i)=>`<article class="entry"><div class="entrytop"><span>${esc(x.time)}</span><span>NOTE ${String(data.diary.length-i).padStart(2,'0')}</span></div><h3>${esc(x.title)}</h3><p>${esc(x.body)}</p></article>`).join(''):'<div class="empty">还没有日记。第一篇，留给今天吧。</div>'}
+function shrink(file){return new Promise((ok,no)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{const k=Math.min(1,1200/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);ok(c.toDataURL('image/jpeg',.8))};im.onerror=()=>{URL.revokeObjectURL(u);no()};im.src=u})}
+async function addPhotos(){const input=document.getElementById('photoFiles'),files=[...input.files];if(!files.length){toast('请先选择照片。');return}const title=document.getElementById('photoTitle').value.trim(),cat=document.getElementById('photoCategory').value;let bad=0;for(const file of files){try{const src=await shrink(file);data.photos.unshift({name:title||file.name,cat,time:stamp(),src});if(!save()){data.photos.shift();renderPhotos();return}}catch(e){bad++}}renderPhotos();input.value='';document.getElementById('photoTitle').value='';if(bad)toast('有 '+bad+' 张图片无法读取。')}
+function renderPhotos(){let f=document.getElementById('filter').value,items=data.photos.filter(x=>f==='全部分类'||x.cat===f);document.getElementById('photoList').innerHTML=items.length?items.map(x=>`<article class="photo"><img src="${x.src}" alt="${esc(x.name)}"><div><strong>${esc(x.name)}</strong><small>${esc(x.cat)} · ${esc(x.time)}</small></div></article>`).join(''):'<div class="empty" style="grid-column:1/-1">这个分类还空着，等一张照片来入住。</div>'}
+function addHoshi(){let title=document.getElementById('hoshiTitle').value.trim(),body=document.getElementById('hoshiText').value.trim(),type=document.getElementById('hoshiType').value;if(!body){toast('写一点想收藏的内容吧。');return}data.hoshi.unshift({title:title||'一个喜欢的瞬间',body,type,time:stamp()});if(!save()){data.hoshi.shift();return}document.getElementById('hoshiTitle').value='';document.getElementById('hoshiText').value='';renderHoshi()}
+function renderHoshi(){document.getElementById('hoshiList').innerHTML=data.hoshi.length?data.hoshi.map((x,i)=>`<article class="entry"><div class="entrytop"><span>${esc(x.time)}</span><span>${esc(x.type)}</span></div><h3>${esc(x.title)}</h3><p>${esc(x.body)}</p></article>`).join(''):'<div class="empty">专属档案还没有内容。慢慢收藏，不着急。</div>'}
+renderDiary();renderPhotos();renderHoshi();
+</script>
+<script>
+(()=>{const K='little_archive_bg',$=id=>document.getElementById(id);let c={bg:'',veil:60};
+try{Object.assign(c,JSON.parse(localStorage.getItem(K)||'{}'))}catch(e){}
+function apply(){const s=document.body.style;s.setProperty('--bg',c.bg||'none');s.setProperty('--veil',c.veil+'%');document.body.classList.toggle('hasbg',!!c.bg);$('bgveil').value=c.veil}
+function keep(){apply();try{localStorage.setItem(K,JSON.stringify(c))}catch(e){toast('背景已换上，但空间不足，下次打开不会保留。')}}
+$('bgbtn').onclick=()=>$('bgpanel').classList.toggle('hidden');
+document.querySelectorAll('[data-bg]').forEach(b=>b.onclick=()=>{c.bg=b.dataset.bg;keep()});
+$('bgveil').oninput=e=>{c.veil=e.target.value;keep()};
+$('bgfile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{c.bg='url("'+await shrink(f)+'")';keep()}catch(x){toast('这张图片无法读取。')}e.target.value=''};
+apply()})();
+</script>
+</body></html>
